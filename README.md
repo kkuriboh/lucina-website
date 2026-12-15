@@ -2,9 +2,10 @@
 
 Static pages built with [Eleventy](https://www.11ty.dev/). Edit the Markdown, rebuild, publish `_site/`.
 
+- `src/index.njk` (Portuguese, `/`) and `src/en/index.njk` (English, `/en/`): the landing pages; screenshots are in `src/img/`
 - `src/privacidade.md`: Política de Privacidade (Portuguese, the authoritative text) at `/privacidade/`
 - `src/privacy.md`: English translation at `/en/privacy/`
-- `src/_includes/layout.njk`, `src/css/style.css`: page layout and style (no scripts, no external requests)
+- `src/_includes/`, `src/css/style.css`: page layout, footer and style (colors and type follow the app's design tokens) (no scripts, no external requests)
 
 ```sh
 nub install         # once

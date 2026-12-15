@@ -1,6 +1,6 @@
 ---
-layout: layout.njk
-title: Privacy Policy
+layout: doc.njk
+title: Privacy Policy · Lucina
 lang: en
 permalink: /en/privacy/
 other: /privacidade/

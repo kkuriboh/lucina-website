@@ -1,0 +1,67 @@
+---
+layout: layout.njk
+title: Lucina — NFC Alarm Clock
+description: An alarm clock that stops only when you get up and tap your phone to your tag.
+lang: en
+permalink: /en/
+other: /
+otherLang: pt-BR
+otherName: Português
+---
+<main class="wrap">
+  <div class="hero">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="{{ '/img/logo-dark.svg' | url }}">
+      <img src="{{ '/img/logo.svg' | url }}" alt="" width="120" height="102">
+    </picture>
+    <h1>Lucina</h1>
+    <p class="lead">An alarm clock that stops only when you get up and tap your phone to your tag.</p>
+    <a class="button" href="#how-it-works">How it works</a>
+    <p class="note">For Android phones with NFC.</p>
+  </div>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li class="glass"><strong>Pair your tag</strong><br><span>Pair your Lucina tag with the app.</span></li>
+      <li class="glass"><strong>Pick the spot</strong><br><span>The bathroom, the kitchen or wherever makes sense for you, away from your bed.</span></li>
+      <li class="glass"><strong>Create an alarm</strong><br><span>Any registered tag dismisses it, or choose a specific one.</span></li>
+      <li class="glass"><strong>Get up and tap</strong><br><span>When it rings, unlock your phone and tap the tag.</span></li>
+    </ol>
+  </section>
+
+  <section aria-label="App screens">
+    <div class="shots">
+      <img src="{{ '/img/en/ringing.webp' | url }}" alt="The ringing alarm screen: tap your phone to your tag" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/en/alarms.webp' | url }}" alt="Alarm list" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/en/editor.webp' | url }}" alt="Editing an alarm" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/en/tags.webp' | url }}" alt="Paired tags" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/en/placement.webp' | url }}" alt="Choosing where to put your tag" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/en/emergency.webp' | url }}" alt="Emergency stop" width="432" height="768" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <ul class="features">
+      <li class="glass"><strong>One-time and repeating alarms</strong><span>By weekday, with a name, sound, gradual volume and vibration.</span></li>
+      <li class="glass"><strong>Several tags</strong><span>Any of them dismisses an alarm, or only the one you choose.</span></li>
+      <li class="glass"><strong>Emergency stop</strong><span>If your tag is lost or NFC fails: hold the button, solve a sum, tap numbers in order or shake.</span></li>
+      <li class="glass"><strong>Your sounds or your phone's</strong><span>Two built-in sounds or your phone's alarm sounds.</span></li>
+      <li class="glass"><strong>Private by default</strong><span>No account, no ads, no subscription and no internet access. Everything stays on your phone.</span></li>
+      <li class="glass"><strong>Light and dark</strong><span>In Portuguese and English. Names hidden on the lock screen.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Before you install</h2>
+    <div class="before glass">
+      <ul>
+        <li>You need a Lucina tag, sold separately. Other NFC tags and cards do not work.</li>
+        <li>You need a phone with NFC and Android 8 or newer.</li>
+        <li>There is no snooze.</li>
+      </ul>
+      <p>The alarm may not ring if the phone is off or out of battery, the app is force-stopped, a permission is removed, or the manufacturer's system restricts the app. Run a test alarm before you rely on the app.</p>
+    </div>
+  </section>
+</main>

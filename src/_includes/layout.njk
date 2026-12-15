@@ -4,16 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>{{ title }} · Lucina</title>
+  <title>{{ title }}</title>
+  {% if description %}<meta name="description" content="{{ description }}">{% endif %}
+  <link rel="icon" href="{{ '/img/logo.svg' | url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
 </head>
 <body>
-  <header>
-    <a class="brand" href="{{ '/' | url }}">Lucina</a>
-    {% if other %}<a href="{{ other | url }}" hreflang="{{ otherLang }}" lang="{{ otherLang }}">{{ otherName }}</a>{% endif %}
+  <header class="top">
+    <a class="brand" href="{{ ('/en/' if lang == 'en' else '/') | url }}">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="{{ '/img/logo-dark.svg' | url }}">
+        <img src="{{ '/img/logo.svg' | url }}" alt="" width="34" height="29">
+      </picture>
+      Lucina
+    </a>
+    {% if other %}<a class="switch" href="{{ other | url }}" hreflang="{{ otherLang }}" lang="{{ otherLang }}">{{ otherName }}</a>{% endif %}
   </header>
-  <main>
-    {{ content | safe }}
-  </main>
+  {{ content | safe }}
+  <footer class="foot">
+    <nav aria-label="{{ 'Rodapé' if lang != 'en' else 'Footer' }}">
+      <a href="{{ ('/en/privacy/' if lang == 'en' else '/privacidade/') | url }}">{{ 'Política de Privacidade' if lang != 'en' else 'Privacy Policy' }}</a>
+      <a href="mailto:suporte-lucina@proton.me">suporte-lucina@proton.me</a>
+    </nav>
+    <p>© Lucina</p>
+  </footer>
 </body>
 </html>

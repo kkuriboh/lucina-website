@@ -1,0 +1,66 @@
+---
+layout: layout.njk
+title: Lucina — Despertador com NFC
+description: Despertador que só desliga quando você levanta e encosta o celular na sua tag.
+lang: pt-BR
+other: /en/
+otherLang: en
+otherName: English
+---
+<main class="wrap">
+  <div class="hero">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="{{ '/img/logo-dark.svg' | url }}">
+      <img src="{{ '/img/logo.svg' | url }}" alt="" width="120" height="102">
+    </picture>
+    <h1>Lucina</h1>
+    <p class="lead">Despertador que só desliga quando você levanta e encosta o celular na sua tag.</p>
+    <a class="button" href="#como-funciona">Como funciona</a>
+    <p class="note">Para celulares Android com NFC.</p>
+  </div>
+
+  <section id="como-funciona">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li class="glass"><strong>Cadastre sua tag</strong><br><span>Pareie a tag Lucina com o app.</span></li>
+      <li class="glass"><strong>Escolha o lugar</strong><br><span>Banheiro, cozinha ou onde fizer sentido para você, longe da cama.</span></li>
+      <li class="glass"><strong>Crie um alarme</strong><br><span>Qualquer tag cadastrada o desliga, ou escolha uma específica.</span></li>
+      <li class="glass"><strong>Levante e encoste</strong><br><span>Quando tocar, desbloqueie o celular e encoste na tag.</span></li>
+    </ol>
+  </section>
+
+  <section aria-label="Telas do app">
+    <div class="shots">
+      <img src="{{ '/img/pt/ringing.webp' | url }}" alt="Tela do alarme tocando: encoste o celular na sua tag" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/pt/alarms.webp' | url }}" alt="Lista de alarmes" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/pt/editor.webp' | url }}" alt="Edição de um alarme" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/pt/tags.webp' | url }}" alt="Tags cadastradas" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/pt/placement.webp' | url }}" alt="Escolha do lugar da tag" width="432" height="768" loading="lazy">
+      <img src="{{ '/img/pt/emergency.webp' | url }}" alt="Desligamento de emergência" width="432" height="768" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>Recursos</h2>
+    <ul class="features">
+      <li class="glass"><strong>Alarmes de uma vez ou repetidos</strong><span>Por dia da semana, com nome, som, volume gradual e vibração.</span></li>
+      <li class="glass"><strong>Várias tags</strong><span>Qualquer uma desliga o alarme, ou só a que você escolher.</span></li>
+      <li class="glass"><strong>Desligamento de emergência</strong><span>Se a tag sumir ou o NFC falhar: segurar o botão, resolver uma conta, tocar números em ordem ou chacoalhar.</span></li>
+      <li class="glass"><strong>Seus sons ou os do aparelho</strong><span>Dois sons próprios ou os sons de alarme do seu celular.</span></li>
+      <li class="glass"><strong>Privado por padrão</strong><span>Sem conta, sem anúncios, sem assinatura e sem acesso à internet. Tudo fica no seu celular.</span></li>
+      <li class="glass"><strong>Claro e escuro</strong><span>Em português e inglês. Nomes ocultos na tela bloqueada.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Antes de instalar</h2>
+    <div class="before glass">
+      <ul>
+        <li>É necessário ter uma tag Lucina, vendida separadamente. Outras tags e cartões NFC não funcionam.</li>
+        <li>É necessário um celular com NFC e Android 8 ou mais recente.</li>
+        <li>Não há soneca.</li>
+      </ul>
+      <p>O alarme pode não tocar se o celular estiver desligado ou sem bateria, se o app for forçado a parar, se uma permissão for retirada ou se o sistema do fabricante restringir o app. Faça um alarme de teste antes de depender do app.</p>
+    </div>
+  </section>
+</main>
