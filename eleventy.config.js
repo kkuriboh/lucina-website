@@ -1,0 +1,5 @@
+export default function (eleventyConfig) {
+  eleventyConfig.addPassthroughCopy({ "src/css": "css" });
+  // Set PATH_PREFIX (for example /lucina/) when the site is served from a subfolder.
+  return { pathPrefix: process.env.PATH_PREFIX || "/", dir: { input: "src", output: "_site" } };
+}

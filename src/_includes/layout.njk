@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ title }} · Lucina</title>
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | url }}">Lucina</a>
+    {% if other %}<a href="{{ other | url }}" hreflang="{{ otherLang }}" lang="{{ otherLang }}">{{ otherName }}</a>{% endif %}
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "lucina-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static pages for Lucina (privacy policy). Edit the Markdown in src/, then build.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8"
+  },
+  "packageManager": "pnpm@12.3.4"
+}
