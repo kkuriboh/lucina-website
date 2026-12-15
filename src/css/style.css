@@ -50,6 +50,19 @@ h2 { font: 600 1.75rem/1.25 var(--serif); margin: 0 0 1.25rem; }
 .before li { margin: .35rem 0; }
 .before p { margin: 0; color: var(--muted); }
 
+/* Carousel controls, added by carousel.js */
+.carousel { position: relative; }
+.carousel .nav { position: absolute; top: calc(50% - 1.5rem); z-index: 1; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 999px; background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); color: var(--text); font: 400 1.75rem/1 system-ui, sans-serif; cursor: pointer; }
+.carousel .nav:first-of-type { left: .25rem; }
+.carousel .nav:nth-of-type(2) { right: .25rem; }
+.carousel .nav:disabled { opacity: .35; cursor: default; }
+.dots { display: flex; justify-content: center; gap: .25rem; }
+.dots button { width: 1.5rem; height: 1.5rem; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.dots button::before { content: ""; width: .5rem; height: .5rem; border-radius: 999px; background: var(--line); transition: width .2s, background .2s; }
+.dots button[aria-current] ::before, .dots button[aria-current]::before { width: 1.25rem; background: linear-gradient(90deg, var(--primary), var(--rose)); }
+.carousel :focus-visible, .shots:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 12px; }
+@media (prefers-reduced-motion: reduce) { .dots button::before { transition: none; } }
+
 /* Footer */
 .foot { padding-block: 2rem 2.5rem; border-top: 1px solid var(--line); margin-top: 2rem; text-align: center; }
 .foot nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; }
